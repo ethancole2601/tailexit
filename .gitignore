@@ -1,0 +1,13 @@
+.env
+policy.json
+.tailexit-state.json
+decision-log.jsonl
+__pycache__/
+*.pyc
+
+IDE.md
+docs/CLAIM-KEY.md
+docs/SUBMIT-FORM.md
+docs/SUBMIT-ANSWERS.md
+docs/tailexit-demo.mp4
+VIDEO-PLAN.md
